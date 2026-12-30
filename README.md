@@ -226,6 +226,8 @@ I'd love to connect with people who enjoy software engineering, competitive prog
     <img src="https://img.shields.io/badge/Email-Send%20a%20Hello-2563EB?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" alt="Email" />
   </a>
   <br /><br />
+  <img src="./coding_cartoon.svg" width="240" alt="Coding Animation" />
+  <br />
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=420&lines=Stay+curious.+Keep+building.;One+commit+at+a+time." alt="Closing Motto" />
 </div>
 
