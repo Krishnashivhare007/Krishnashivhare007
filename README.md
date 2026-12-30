@@ -14,7 +14,7 @@
 
 <!-- Clean Profile & Social Links -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank">
+  <a href="https://www.linkedin.com/in/krishna-shivhare-465a65288/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a" alt="LinkedIn" />
   </a>
   <a href="mailto:krishnashivhare197@gmail.com">
@@ -183,14 +183,14 @@ I enjoy breaking complex problems into clean architectures—whether that's opti
 
 ### 🚀 Featured projects
 
+### 🚀 Featured & Latest Public Projects
+
 | Project | Tech Stack | Overview | Link |
 | :--- | :--- | :--- | :--- |
 | **MultiMind** | JavaScript, Full-Stack & AI | Flagship AI & web engineering project | [View Repo](https://github.com/Krishnashivhare007/MultiMind) |
+| **NexHire AI** | React, Redux Toolkit, Node.js, Express, MongoDB, OpenAI API, Web Speech API | AI-powered recruitment & adaptive mock-interview platform with real-time speech-to-text | [View Repo](https://github.com/Krishnashivhare007/NexHire-AI) |
+| **EduSpark** | React (Vite), Redux Toolkit, Node.js, MongoDB, Gemini API, Stripe, Firebase, Mermaid, Recharts | AI exam notes generator creating structured study guides, diagrams, charts & printable PDFs | [View Repo](https://github.com/Krishnashivhare007/EduSpark) |
 | **LangGraph Chatbot Basic** | Python, LangGraph | Graph-based conversational AI workflow | [View Repo](https://github.com/Krishnashivhare007/LangGraph_Chatbot_Basic) |
-| **Person Counting System** | Python, YOLO, Ultralytics, OpenCV | Real-time person detection and counting pipeline | [All Repos](https://github.com/Krishnashivhare007?tab=repositories) |
-| **News Headlines Summary Creator** | Python, News API, BeautifulSoup | Fetches and summarizes live news headlines | [All Repos](https://github.com/Krishnashivhare007?tab=repositories) |
-| **JavaScript Fighting Game** | JavaScript, HTML5 Canvas, Sprites | Interactive 2D browser fighting game | [All Repos](https://github.com/Krishnashivhare007?tab=repositories) |
-| **Space Shooter Game** | Python, APIs | Arcade space shooter with API integration | [All Repos](https://github.com/Krishnashivhare007?tab=repositories) |
 
 ---
 
@@ -200,7 +200,7 @@ I'd love to connect with people who enjoy software engineering, competitive prog
 
 <div align="center">
   <br />
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank">
+  <a href="https://www.linkedin.com/in/krishna-shivhare-465a65288/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a" alt="LinkedIn" />
   </a>
   <a href="mailto:krishnashivhare197@gmail.com">
