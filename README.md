@@ -52,16 +52,20 @@ I enjoy breaking complex problems into clean architectures—whether that's opti
 <table>
   <tr>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
-      <br /><sub><b>Java</b></sub>
+      <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
+      <br /><sub><b>JavaScript</b></sub>
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" />
       <br /><sub><b>Python</b></sub>
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
-      <br /><sub><b>JavaScript</b></sub>
+      <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
+      <br /><sub><b>Java</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="44" height="44" alt="SQL" />
+      <br /><sub><b>SQL</b></sub>
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" />
@@ -74,20 +78,24 @@ I enjoy breaking complex problems into clean architectures—whether that's opti
   </tr>
 </table>
 
-#### Full-Stack, Databases & Tools
+#### Frontend & Backend
 <table>
   <tr>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
+      <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React.js" />
       <br /><sub><b>React.js</b></sub>
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite" />
-      <br /><sub><b>Vite</b></sub>
+      <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" />
+      <br /><sub><b>Next.js</b></sub>
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="Redux" />
+      <img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="Redux Toolkit" />
       <br /><sub><b>Redux Toolkit</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" />
+      <br /><sub><b>Tailwind CSS</b></sub>
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
@@ -97,9 +105,35 @@ I enjoy breaking complex problems into clean architectures—whether that's opti
       <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express.js" />
       <br /><sub><b>Express.js</b></sub>
     </td>
+  </tr>
+</table>
+
+#### Databases, Cloud & DevOps
+<table>
+  <tr>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
       <br /><sub><b>MongoDB</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" />
+      <br /><sub><b>Redis</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" />
+      <br /><sub><b>AWS & S3</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
+      <br /><sub><b>Docker</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" />
+      <br /><sub><b>Firebase</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
+      <br /><sub><b>Postman</b></sub>
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
@@ -112,34 +146,19 @@ I enjoy breaking complex problems into clean architectures—whether that's opti
   </tr>
 </table>
 
-#### AI, Data Analysis & Computer Vision
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=opencv" width="48" height="48" alt="OpenCV" />
-      <br /><sub><b>OpenCV</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas" />
-      <br /><sub><b>Pandas</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy" />
-      <br /><sub><b>NumPy</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="44" height="44" alt="Matplotlib" />
-      <br /><sub><b>Matplotlib</b></sub>
-    </td>
-  </tr>
-</table>
-
+#### Generative AI, Agentic Workflows & Backend
 <p>
-  <img src="https://img.shields.io/badge/YOLO%20%7C%20Ultralytics-0f172a?style=flat-square&logo=ultralytics&logoColor=38BDF8" alt="YOLO Ultralytics" />
-  <img src="https://img.shields.io/badge/BeautifulSoup-0f172a?style=flat-square&logo=python&logoColor=A78BFA" alt="BeautifulSoup" />
-  <img src="https://img.shields.io/badge/REST%20APIs-0f172a?style=flat-square&logo=fastapi&logoColor=22D3EE" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/LangChain-0f172a?style=for-the-badge&logo=langchain&logoColor=38BDF8" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-0f172a?style=for-the-badge&logo=langchain&logoColor=A78BFA" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/RAG%20Pipelines-0f172a?style=for-the-badge&logo=openai&logoColor=22D3EE" alt="RAG" />
+  <img src="https://img.shields.io/badge/Qdrant%20Vector%20DB-0f172a?style=for-the-badge&logo=databricks&logoColor=F43F5E" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Embeddings-0f172a?style=for-the-badge&logo=python&logoColor=60A5FA" alt="Embeddings" />
+  <img src="https://img.shields.io/badge/Gemini%20API-0f172a?style=for-the-badge&logo=googlegemini&logoColor=8B5CF6" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/REST%20APIs-0f172a?style=for-the-badge&logo=fastapi&logoColor=22D3EE" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/JWT%20Auth-0f172a?style=for-the-badge&logo=jsonwebtokens&logoColor=FB923C" alt="JWT Auth" />
+  <img src="https://img.shields.io/badge/CI%2FCD-0f172a?style=for-the-badge&logo=githubactions&logoColor=3B82F6" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/Render-0f172a?style=for-the-badge&logo=render&logoColor=FFFFFF" alt="Render" />
 </p>
-
 ---
 
 ### 📈 My GitHub activity
